@@ -1,3 +1,6 @@
+# Wednesday, December 9, 2026
+✔️ Arguments `entrant1Score` and `entrant2Score` were added to mutation `reportBracketSet`. Pass both, together with `winnerId`, to report a set by its score alone (for example 3-1) without per-game data. `entrant1Score` is the score of the entrant in slot index 0 and `entrant2Score` the entrant in slot index 1; the winner must have the higher score. They can't be combined with `gameData` or `isDQ`, ties aren't supported, and they only apply to head-to-head sets. Reporting a score this way replaces any games already reported on the set. To change the score of a completed set, call `resetSet` first.
+
 # Friday, October 23, 2026
 ✔️ Field `bestOf` was added to object type `Set`. When `setGamesType` is best of (`1`), it is the number of games one must win a majority out of to win the set; when `setGamesType` is total games (`2`), use `totalGames` instead. It may be null on sets with no game settings, in which case the set defaults to best of 3.
 
